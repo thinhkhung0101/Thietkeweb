@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Web Music</title>
+
+<style>
+
+body{
+margin:0;
+background:#ffffff;
+color:#222;
+font-family:Arial;
+}
+
+/* HEADER giữ màu cũ */
+header{
+background:#1f1f1f;
+color:white;
+padding:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.container{
+display:flex;
+height:90vh;
+}
+
+/* LEFT */
+.left{
+width:30%;
+border-right:1px solid #ddd;
+padding:20px;
+background:#fafafa;
+}
+
+.left h2{
+text-align:center;
+margin-bottom:20px;
+color:#333;
+}
+
+/* RIGHT */
+.right{
+width:70%;
+padding:20px;
+text-align:center;
+}
+
+/* LINK */
+a{
+display:block;
+padding:12px;
+color:#333;
+text-decoration:none;
+border-bottom:1px solid #eee;
+transition:0.2s;
+}
+
+a:hover{
+background:#f0f0f0;
+padding-left:18px;
+}
+
+/* VIDEO */
+iframe{
+margin-top:20px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🎵 My Music Website 🎵
+</header>
+
+<div class="container">
+
+<div class="left">
+
+<h2>🎧 Danh sách bài hát</h2>
+
+<a href="https://www.youtube.com/embed/t7tZFq29lis" target="music">
+Hong Kong 1 - Nguyễn Trọng Tài x San Ji x Double X
+</a>
+
+<a href="https://www.youtube.com/embed/Y7nkqZvQcBQ" target="music">
+Anh cứ đi đi - Hari Won
+</a>
+
+<a href="https://www.youtube.com/embed/2MZ_oQOGC24" target="music">
+Đúng người đúng thời điểm - Thanh Hưng
+</a>
+
+<a href="https://www.youtube.com/embed/SA35ldy92s0" target="music">
+Chiều hôm ấy - Jaykii
+</a>
+
+</div>
+
+<div class="right">
+
+<h2>🎬 Video đang phát</h2>
+
+<iframe name="music"
+width="80%"
+height="400"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+</body>
+</html>
